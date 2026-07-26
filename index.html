@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PLUMBER SANTOSHBHAI | Trusted Plumbing in Gota, Ahmedabad</title>
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a3a6b',
+                        primaryLight: '#2a5a9b',
+                        primaryDark: '#0f2444',
+                        accent: '#3b82f6',
+                        lightBg: '#f0f6ff',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(145deg, #0f2444 0%, #1a3a6b 50%, #2a5a9b 100%);
+        }
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.25);
+        }
+        .star-gold {
+            color: #fbbf24;
+        }
+        .btn-call {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+            transition: all 0.2s ease;
+        }
+        .btn-call:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 24px rgba(34, 197, 94, 0.4);
+        }
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            transition: all 0.2s ease;
+        }
+        .btn-whatsapp:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+        }
+        .btn-outline-light {
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            transition: all 0.2s ease;
+        }
+        .btn-outline-light:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: #fff;
+        }
+        .testimonial-card {
+            background: white;
+            border-radius: 1.25rem;
+            transition: all 0.25s ease;
+        }
+        .testimonial-card:hover {
+            box-shadow: 0 16px 40px -8px rgba(26, 58, 107, 0.18);
+            transform: translateY(-3px);
+        }
+        .service-icon {
+            background: linear-gradient(135deg, #e8effa, #d4e2f5);
+            width: 64px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 16px;
+            color: #1a3a6b;
+            font-size: 28px;
+            transition: all 0.2s ease;
+        }
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, #1a3a6b, #2a5a9b);
+            color: #fff;
+            transform: scale(1.05);
+        }
+        .value-icon {
+            background: rgba(26, 58, 107, 0.08);
+            width: 52px;
+            height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: #1a3a6b;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+        .bottom-bar {
+            background: white;
+            box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.10);
+        }
+        .rating-badge {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        .map-card {
+            background: white;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #1a3a6b, #3b82f6);
+            border-radius: 4px;
+        }
+        .section-title-left::after {
+            left: 0;
+            transform: none;
+        }
+        @media (max-width: 640px) {
+            .hero-headline {
+                font-size: 1.75rem;
+                line-height: 1.2;
+            }
+            .hero-subheadline {
+                font-size: 1rem;
+            }
+            .btn-call,
+            .btn-whatsapp {
+                font-size: 0.95rem;
+                padding: 0.6rem 1.25rem;
+            }
+        }
+        @media (min-width: 768px) {
+            .hero-headline {
+                font-size: 3rem;
+                line-height: 1.1;
+            }
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+        }
+        .fixed-bottom-spacer {
+            height: 76px;
+        }
+        @media (min-width: 640px) {
+            .fixed-bottom-spacer {
+                height: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="bg-white shadow-md sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <div class="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-gradient-to-br from-primary to-primaryLight flex items-center justify-center text-white text-lg md:text-xl font-bold shadow-md">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <div>
+                        <div class="text-primary font-extrabold text-base md:text-xl tracking-tight leading-tight">
+                            PLUMBER <span class="text-primaryLight">SANTOSHBHAI</span>
+                        </div>
+                        <div class="hidden sm:flex items-center gap-1 text-xs text-gray-500">
+                            <i class="fas fa-star text-yellow-400 text-[10px]"></i>
+                            <span class="font-medium">5.0</span>
+                            <span class="text-gray-400">·</span>
+                            <span>22+ Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desktop right side -->
+                <div class="hidden md:flex items-center gap-5">
+                    <!-- Rating Badge -->
+                    <div class="flex items-center gap-2 bg-gray-50 px-3 py-1.5 rounded-full border border-gray-200">
+                        <div class="flex text-yellow-400 text-sm">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm font-semibold text-gray-700">5.0</span>
+                        <span class="text-xs text-gray-400">(22+ reviews)</span>
+                    </div>
+                    <!-- Call button -->
+                    <a href="tel:+916355925636"
+                    class="btn-call text-white font-semibold px-5 py-2.5 rounded-full text-sm shadow-lg shadow-green-500/20 flex items-center gap-2">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </div>
+
+            <!-- Mobile: rating + hamburger -->
+            <div class="flex items-center gap-3 md:hidden">
+                <div class="flex items-center gap-1 text-xs bg-gray-50 px-2 py-1 rounded-full border border-gray-200">
+                    <span class="text-yellow-400 text-[10px]"><i class="fas fa-star"></i></span>
+                    <span class="font-semibold text-gray-700 text-[10px]">5.0</span>
+                    <span class="text-gray-400 text-[9px]">(22+)</span>
+                </div>
+                <a href="tel:+916355925636"
+                class="btn-call text-white font-semibold px-3.5 py-2 rounded-full text-xs shadow-lg shadow-green-500/20 flex items-center gap-1.5">
+                <i class="fas fa-phone"></i> Call
+            </a>
+        </div>
+    </div>
+</div>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero-gradient text-white py-12 md:py-20 px-4 relative overflow-hidden">
+    <!-- subtle decorative circles -->
+    <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3"></div>
+    <div class="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/4"></div>
+
+    <div class="max-w-5xl mx-auto relative z-10">
+        <div class="text-center">
+            <!-- Mobile rating badge -->
+            <div class="inline-flex items-center gap-2 rating-badge text-white/90 text-xs md:text-sm px-4 py-1.5 rounded-full mb-4 md:mb-5">
+                <span class="flex text-yellow-400 text-[10px] md:text-xs">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </span>
+                <span class="font-semibold">5.0</span>
+                <span class="text-white/60">·</span>
+                <span>22+ Google Reviews</span>
+            </div>
+
+            <h1 class="hero-headline font-extrabold text-white leading-tight max-w-3xl mx-auto">
+                Trusted &amp; Affordable <br class="hidden sm:block" />
+                <span class="text-blue-300">Plumbing Services</span> in Gota, Ahmedabad
+            </h1>
+
+            <p class="hero-subheadline text-white/80 max-w-2xl mx-auto mt-4 md:mt-5 text-base md:text-lg font-light leading-relaxed">
+                Honest pricing, no hidden fees, and <span class="text-white font-medium">fast response</span> — serving Gota,
+                Nirma University &amp; surrounding areas with genuine care.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 md:gap-4 mt-6 md:mt-8">
+                <a href="tel:+916355925636"
+                class="btn-call text-white font-bold px-8 py-3.5 rounded-full text-base md:text-lg shadow-lg shadow-green-500/30 flex items-center gap-3 w-full sm:w-auto justify-center">
+                <i class="fas fa-phone"></i> Call Now: +91 6355 925 636
+            </a>
+            <a href="https://wa.me/916355925636?text=Hi%20Santoshbhai%2C%20I%20need%20plumbing%20help!"
+            target="_blank"
+            class="btn-whatsapp text-white font-semibold px-7 py-3.5 rounded-full text-base md:text-lg shadow-lg shadow-green-500/20 flex items-center gap-3 w-full sm:w-auto justify-center">
+            <i class="fab fa-whatsapp text-xl"></i> WhatsApp Us
+        </a>
+    </div>
+
+    <!-- Trust indicators -->
+    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-6 text-white/60 text-xs md:text-sm">
+        <span><i class="fas fa-shield-alt text-blue-300 mr-1.5"></i> Licensed &amp; Insured</span>
+        <span><i class="fas fa-clock text-blue-300 mr-1.5"></i> 24/7 Emergency Service</span>
+        <span><i class="fas fa-rupee-sign text-blue-300 mr-1.5"></i> Transparent Pricing</span>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="py-14 md:py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12 md:mb-16">
+            <h2 class="section-title text-2xl md:text-3xl font-extrabold text-primary">
+                Why Choose <span class="text-primaryLight">PLUMBER SANTOSHBHAI</span>
+            </h2>
+            <p class="text-gray-500 mt-4 max-w-xl mx-auto text-sm md:text-base">
+                We deliver honest, friendly, and fast plumbing solutions you can trust.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-7">
+            <!-- Value 1 -->
+            <div class="bg-lightBg rounded-2xl p-6 md:p-7 card-hover border border-blue-50/50">
+                <div class="value-icon mb-4">
+                    <i class="fas fa-tag"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg md:text-xl">Transparent Pricing</h3>
+                <p class="text-gray-600 text-sm md:text-base mt-2 leading-relaxed">
+                    No hidden charges, no surprise fees. We quote fair prices and stick to them.
+                </p>
+            </div>
+            <!-- Value 2 -->
+            <div class="bg-lightBg rounded-2xl p-6 md:p-7 card-hover border border-blue-50/50">
+                <div class="value-icon mb-4">
+                    <i class="fas fa-smile"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg md:text-xl">Polite &amp; Friendly</h3>
+                <p class="text-gray-600 text-sm md:text-base mt-2 leading-relaxed">
+                    Courteous service with a smile. We treat your home with respect and care.
+                </p>
+            </div>
+            <!-- Value 3 -->
+            <div class="bg-lightBg rounded-2xl p-6 md:p-7 card-hover border border-blue-50/50">
+                <div class="value-icon mb-4">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg md:text-xl">Quick &amp; Genuine</h3>
+                <p class="text-gray-600 text-sm md:text-base mt-2 leading-relaxed">
+                    Fast response times and genuine solutions that last. No cutting corners.
+                </p>
+            </div>
+            <!-- Value 4 -->
+            <div class="bg-lightBg rounded-2xl p-6 md:p-7 card-hover border border-blue-50/50">
+                <div class="value-icon mb-4">
+                    <i class="fas fa-map-pin"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg md:text-xl">Local to Gota</h3>
+                <p class="text-gray-600 text-sm md:text-base mt-2 leading-relaxed">
+                    Serving Gota, Nirma University, and all surrounding Ahmedabad areas.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICES OFFERED ===== -->
+<section class="py-14 md:py-20 px-4 bg-lightBg">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12 md:mb-16">
+            <h2 class="section-title text-2xl md:text-3xl font-extrabold text-primary">
+                Our <span class="text-primaryLight">Plumbing Services</span>
+            </h2>
+            <p class="text-gray-500 mt-4 max-w-xl mx-auto text-sm md:text-base">
+                Professional solutions for every plumbing need — residential &amp; commercial.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-7">
+            <!-- Service 1 -->
+            <div class="service-card bg-white rounded-2xl p-6 md:p-7 card-hover border border-gray-100 shadow-sm">
+                <div class="service-icon mb-4">
+                    <i class="fas fa-wrench"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg">Pipe Leak Repair &amp; Fitting</h3>
+                <p class="text-gray-500 text-sm mt-1.5 leading-relaxed">
+                    Fast leak detection and durable pipe fitting for kitchens, bathrooms &amp; more.
+                </p>
+            </div>
+            <!-- Service 2 -->
+            <div class="service-card bg-white rounded-2xl p-6 md:p-7 card-hover border border-gray-100 shadow-sm">
+                <div class="service-icon mb-4">
+                    <i class="fas fa-toilet"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg">Toilet &amp; Bathroom Maintenance</h3>
+                <p class="text-gray-500 text-sm mt-1.5 leading-relaxed">
+                    Complete bathroom plumbing upkeep — from faucets to flush systems.
+                </p>
+            </div>
+            <!-- Service 3 -->
+            <div class="service-card bg-white rounded-2xl p-6 md:p-7 card-hover border border-gray-100 shadow-sm">
+                <div class="service-icon mb-4">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg">Water Heater (Geyser) Installation</h3>
+                <p class="text-gray-500 text-sm mt-1.5 leading-relaxed">
+                    Professional geyser installation &amp; servicing for reliable hot water.
+                </p>
+            </div>
+            <!-- Service 4 -->
+            <div class="service-card bg-white rounded-2xl p-6 md:p-7 card-hover border border-gray-100 shadow-sm">
+                <div class="service-icon mb-4">
+                    <i class="fas fa-broom"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg">Drain Cleaning &amp; Tank Cleaning</h3>
+                <p class="text-gray-500 text-sm mt-1.5 leading-relaxed">
+                    Unclog blocked drains and hygienic water tank cleaning services.
+                </p>
+            </div>
+            <!-- Service 5 -->
+            <div class="service-card bg-white rounded-2xl p-6 md:p-7 card-hover border border-gray-100 shadow-sm">
+                <div class="service-icon mb-4">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3 class="text-primary font-bold text-lg">General Plumbing Overhaul</h3>
+                <p class="text-gray-500 text-sm mt-1.5 leading-relaxed">
+                    Complete plumbing system check-ups, upgrades, and full-scale repairs.
+                </p>
+            </div>
+            <!-- Service 6 — emergency highlight -->
+            <div class="service-card bg-gradient-to-br from-primary to-primaryLight rounded-2xl p-6 md:p-7 card-hover border border-primary/10 shadow-md text-white">
+                <div class="service-icon mb-4 bg-white/20 text-white">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3 class="font-bold text-lg">24/7 Emergency Service</h3>
+                <p class="text-blue-100 text-sm mt-1.5 leading-relaxed">
+                    Burst pipe? No water? Call us anytime — we&rsquo;re here to help.
+                </p>
+                <a href="tel:+916355925636"
+                class="inline-block mt-4 bg-white/20 hover:bg-white/30 text-white font-semibold px-5 py-2 rounded-full text-sm transition">
+                <i class="fas fa-phone mr-1.5"></i> Call Emergency
+            </a>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="py-14 md:py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12 md:mb-16">
+            <h2 class="section-title text-2xl md:text-3xl font-extrabold text-primary">
+                What Our <span class="text-primaryLight">Customers Say</span>
+            </h2>
+            <p class="text-gray-500 mt-4 max-w-xl mx-auto text-sm md:text-base">
+                Real reviews from real people in Gota and Ahmedabad.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-7">
+            <!-- Testimonial 1: Katara Tanvi -->
+            <div class="testimonial-card p-6 md:p-7 border border-gray-100 shadow-sm">
+                <div class="flex items-center gap-1 text-yellow-400 text-sm mb-3">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-700 text-sm md:text-base leading-relaxed italic">
+                    &ldquo;Nice behaviour and not asking extra money&rdquo;
+                </p>
+                <div class="flex items-center gap-2 mt-4 pt-4 border-t border-gray-100">
+                    <div class="w-9 h-9 rounded-full bg-primary/10 text-primary flex items-center justify-center font-semibold text-sm">
+                        KT
+                    </div>
+                    <div>
+                        <div class="font-semibold text-primary text-sm">Katara Tanvi</div>
+                        <div class="flex items-center gap-1 text-[10px] text-gray-400">
+                            <i class="fas fa-check-circle text-green-500"></i> Verified Customer
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2: Rana -->
+            <div class="testimonial-card p-6 md:p-7 border border-gray-100 shadow-sm">
+                <div class="flex items-center gap-1 text-yellow-400 text-sm mb-3">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-700 text-sm md:text-base leading-relaxed italic">
+                    &ldquo;Best person best service and also the replies genuine and good&rdquo;
+                </p>
+                <div class="flex items-center gap-2 mt-4 pt-4 border-t border-gray-100">
+                    <div class="w-9 h-9 rounded-full bg-primary/10 text-primary flex items-center justify-center font-semibold text-sm">
+                        R
+                    </div>
+                    <div>
+                        <div class="font-semibold text-primary text-sm">Rana</div>
+                        <div class="flex items-center gap-1 text-[10px] text-gray-400">
+                            <i class="fas fa-check-circle text-green-500"></i> Verified Customer
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3: Shiv petro chem -->
+            <div class="testimonial-card p-6 md:p-7 border border-gray-100 shadow-sm">
+                <div class="flex items-center gap-1 text-yellow-400 text-sm mb-3">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-700 text-sm md:text-base leading-relaxed italic">
+                    &ldquo;Good service and friendly&rdquo;
+                </p>
+                <div class="flex items-center gap-2 mt-4 pt-4 border-t border-gray-100">
+                    <div class="w-9 h-9 rounded-full bg-primary/10 text-primary flex items-center justify-center font-semibold text-sm">
+                        SP
+                    </div>
+                    <div>
+                        <div class="font-semibold text-primary text-sm">Shiv petro chem</div>
+                        <div class="flex items-center gap-1 text-[10px] text-gray-400">
+                            <i class="fas fa-check-circle text-green-500"></i> Verified Customer
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Google rating summary -->
+        <div class="text-center mt-8">
+            <div class="inline-flex items-center gap-3 bg-gray-50 px-5 py-2.5 rounded-full border border-gray-200">
+                <span class="flex text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </span>
+                <span class="font-bold text-primary">5.0</span>
+                <span class="text-gray-400">·</span>
+                <span class="text-gray-600 text-sm">Based on <strong>22+</strong> Google Reviews</span>
+                <a href="https://search.google.com/local/reviews?placeid=ChIJN5t_RHg0XzkRwPB1ksW0GcE"
+                target="_blank"
+                class="text-blue-600 text-sm font-medium hover:underline ml-1">
+                Read all
+            </a>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ===== LOCATION & CONTACT ===== -->
+<section class="py-14 md:py-20 px-4 bg-lightBg">
+    <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-start">
+
+            <!-- Left: Address & Map info -->
+            <div>
+                <h2 class="section-title section-title-left text-2xl md:text-3xl font-extrabold text-primary mb-4">
+                    Find Us <span class="text-primaryLight">in Gota</span>
+                </h2>
+                <p class="text-gray-500 text-sm md:text-base mb-5">
+                    We&rsquo;re conveniently located near Nirma University. Come visit or give us a call.
+                </p>
+
+                <div class="bg-white rounded-2xl p-6 md:p-7 shadow-sm border border-gray-100 space-y-4">
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-primary text-sm">Address</div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Shop 11, Malabar Hill, nr. NIRMA UNIVERSITY, <br />
+                                Gota, Ahmedabad, Gujarat 382481, India
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-primary text-sm">Plus Code</div>
+                            <p class="text-gray-600 text-sm">4GFW+QW Ahmedabad, Gujarat, India</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-primary text-sm">Phone</div>
+                            <p class="text-gray-600 text-sm">
+                                <a href="tel:+916355925636" class="hover:text-primary transition">+91 6355 925 636</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action buttons -->
+                <div class="flex flex-col sm:flex-row gap-3 mt-5">
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=Shop+11%2C+Malabar+Hill%2C+nr.+NIRMA+UNIVERSITY%2C+Gota%2C+Ahmedabad%2C+Gujarat+382481"
+                    target="_blank"
+                    class="bg-primary hover:bg-primaryLight text-white font-semibold px-6 py-3 rounded-full text-sm shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition">
+                    <i class="fas fa-directions"></i> Get Directions
+                </a>
+                <a href="tel:+916355925636"
+                class="btn-call text-white font-semibold px-6 py-3 rounded-full text-sm shadow-lg shadow-green-500/20 flex items-center justify-center gap-2 transition">
+                <i class="fas fa-phone"></i> Call Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Right: Emergency CTA + map placeholder -->
+    <div class="space-y-6">
+        <!-- Emergency box -->
+        <div class="bg-gradient-to-br from-primary to-primaryDark text-white rounded-2xl p-7 md:p-8 shadow-xl">
+            <div class="flex items-center gap-3 mb-3">
+                <span class="text-3xl animate-pulse">🆘</span>
+                <h3 class="text-xl font-extrabold">Urgent Repair?</h3>
+            </div>
+            <p class="text-blue-100 text-sm md:text-base leading-relaxed">
+                We respond quickly to emergencies. Don&rsquo;t wait — call us right now.
+            </p>
+            <a href="tel:+916355925636"
+            class="mt-4 inline-flex items-center gap-2 bg-white/20 hover:bg-white/30 text-white font-bold px-6 py-3 rounded-full text-sm transition border border-white/20">
+            <i class="fas fa-phone"></i> +91 6355 925 636
+        </a>
+    </div>
+
+    <!-- Map card (static) -->
+    <div class="map-card border border-gray-200">
+        <div class="relative w-full h-48 md:h-56 bg-gray-200">
+            <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14717.336140606862!2d72.565989!3d23.113781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e3474f87f9b37%3A0xc119b5c59275f0c0!2sShop%2011%2C%20Malabar%20Hill%2C%20nr.%20NIRMA%20UNIVERSITY%2C%20Gota%2C%20Ahmedabad%2C%20Gujarat%20382481!5e0!3m2!1sen!2sin!4v1700000000000"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+<div class="p-4 bg-white flex items-center justify-between">
+    <span class="text-xs text-gray-500">
+        <i class="fas fa-map-pin text-primary mr-1"></i> Shop 11, Malabar Hill, Gota
+    </span>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Shop+11%2C+Malabar+Hill%2C+nr.+NIRMA+UNIVERSITY%2C+Gota%2C+Ahmedabad%2C+Gujarat+382481"
+    target="_blank"
+    class="text-primary text-xs font-semibold hover:underline">
+    Open in Maps <i class="fas fa-arrow-right ml-1"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-primaryDark text-white/70 py-8 px-4 border-t border-white/10">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div>
+            <span class="font-bold text-white text-lg">PLUMBER SANTOSHBHAI</span>
+            <span class="block text-xs text-white/40 mt-0.5">Professional Plumbing Services</span>
+        </div>
+        <div class="flex items-center gap-4 text-sm">
+            <a href="tel:+916355925636" class="hover:text-white transition"><i class="fas fa-phone mr-1.5"></i> +91 6355 925 636</a>
+            <span class="text-white/20">|</span>
+            <span class="text-xs">© 2026 All rights reserved.</span>
+        </div>
+        <div class="flex items-center gap-3">
+            <a href="https://wa.me/916355925636?text=Hi%20Santoshbhai%2C%20I%20need%20plumbing%20help!"
+            target="_blank"
+            class="text-white/50 hover:text-white transition text-lg">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+916355925636" class="text-white/50 hover:text-white transition text-lg">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Shop+11%2C+Malabar+Hill%2C+nr.+NIRMA+UNIVERSITY%2C+Gota%2C+Ahmedabad%2C+Gujarat+382481"
+        target="_blank"
+        class="text-white/50 hover:text-white transition text-lg">
+        <i class="fas fa-map-pin"></i>
+    </a>
+</div>
+</div>
+</footer>
+
+<!-- ===== FIXED BOTTOM MOBILE ACTION BAR ===== -->
+<div class="fixed bottom-0 left-0 right-0 z-50 bottom-bar md:hidden">
+    <div class="flex items-center justify-between px-4 py-3">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
+                <i class="fas fa-wrench"></i>
+            </div>
+            <div>
+                <div class="text-primary font-bold text-xs leading-tight">PLUMBER SANTOSHBHAI</div>
+                <div class="flex items-center gap-0.5 text-yellow-400 text-[9px]">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <span class="text-gray-400 text-[8px] ml-1">5.0</span>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <a href="https://wa.me/916355925636?text=Hi%20Santoshbhai%2C%20I%20need%20plumbing%20help!"
+            target="_blank"
+            class="btn-whatsapp text-white font-semibold px-4 py-2.5 rounded-full text-xs shadow-lg flex items-center gap-1.5">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="tel:+916355925636"
+        class="btn-call text-white font-bold px-5 py-2.5 rounded-full text-xs shadow-lg shadow-green-500/30 flex items-center gap-1.5">
+        <i class="fas fa-phone"></i> Call
+    </a>
+</div>
+</div>
+</div>
+
+<!-- Spacer for fixed bottom bar on mobile -->
+<div class="fixed-bottom-spacer"></div>
+
+<!-- ===== SCROLL-TO-TOP (optional) ===== -->
+<script>
+    // Smooth scroll for anchor links (if any)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if (href === '#') return;
+            const target = document.querySelector(href);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
